@@ -14,28 +14,6 @@ git clone https://github.com/happyxuchen/issue-tracker.git
 cd issue-tracker
 ```
 
-## Publish to GitHub (first time)
-
-1. On [GitHub](https://github.com/new), create a **new** empty repository (e.g. name `issue-tracker`). Do **not** add a README, `.gitignore`, or license there if you already have them locally.
-2. In this project directory:
-
-```bash
-git remote add origin https://github.com/happyxuchen/issue-tracker.git
-git add .
-git commit -m "Initial commit: issue tracker full stack"
-git push -u origin master
-```
-
-If your default branch on GitHub is `main`, either rename locally (`git branch -m main`) before the first push, or push with `git push -u origin master:main`.
-
-With [GitHub CLI](https://cli.github.com/) (`gh auth login` first):
-
-```bash
-gh repo create happyxuchen/issue-tracker --private --source=. --remote=origin --push
-```
-
-Adjust `--public` / `--private` and repo name as you prefer.
-
 ## What Is Implemented
 
 - User auth flow (`register`, `login`, `logout`, `me`)
